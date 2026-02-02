@@ -1,0 +1,11 @@
+{
+  "name": "tamilarasan-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio site for Tamilarasan K",
+  "scripts": {
+    "start": "npx http-server -c-1 -p 8080",
+    "deploy": "gh-pages -d ."
+  },
+  "devDependencies": {}
+}

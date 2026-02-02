@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#081022"/>
+      <stop offset="1" stop-color="#0b0b0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)"/>
+  <circle cx="620" cy="320" r="260" fill="#0f1728" />
+  <rect x="380" y="150" width="420" height="600" rx="18" fill="#142130" opacity="0.06"/>
+  <circle cx="620" cy="320" r="220" fill="#23333f"/>
+  <circle cx="620" cy="320" r="180" fill="#6ee7b7" opacity="0.08"/>
+  <text x="620" y="340" font-family="Inter, sans-serif" font-size="22" fill="#9fb0c3" text-anchor="middle">Hero portrait</text>
+</svg>
